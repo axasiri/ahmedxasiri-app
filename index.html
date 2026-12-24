@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AhmedxAsiri – حمّل التطبيق | Get the app</title>
+<meta name="description" content="تطبيق AhmedxAsiri: تختيمات ألعاب كاملة مترجمة للعربية وحلقات حصرية.">
+<meta property="og:title" content="AhmedxAsiri – تختيمات ألعاب">
+<meta property="og:description" content="تختيمات ألعاب كاملة مترجمة للعربية وحلقات حصرية داخل التطبيق.">
+<meta property="og:image" content="https://ahmedxasiri.com/logo.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#370f5e;color:#fff;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;display:grid;place-items:center;text-align:center;padding:32px 20px}
+main{max-width:520px}
+img{width:min(420px,90%);height:auto}
+h1{font-size:28px;line-height:1.25;margin:16px 0 8px}
+p{color:#e3d4f5;margin:0 0 28px}
+.btns{display:flex;flex-direction:column;gap:12px;align-items:center}
+a.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:min(320px,100%);min-height:56px;border-radius:16px;background:#fff;color:#1d0f2e;text-decoration:none;font-weight:700;font-size:18px}
+a.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+small{display:block;margin-top:28px;color:#cbb6e6}
+small a{color:#fff}
+</style>
+</head>
+<body>
+<main>
+<img src="logo.png" width="1040" height="420" alt="AhmedxAsiri">
+<h1>تختيمات ألعاب كاملة، حلقة بحلقة<br><span style="font-size:20px;font-weight:600">Full game walkthroughs, episode by episode</span></h1>
+<p>حلقات حصرية مترجمة للعربية داخل تطبيق AhmedxAsiri.</p>
+<div class="btns">
+ <!-- Replace APPSTORE_LINK with your App Store link once the app is approved (the button stays hidden until then). -->
+ <a class="btn" id="ios" href="APPSTORE_LINK"> App Store – آيفون</a>
+ <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=com.ahmedxasiri.app">▶ Google Play – أندرويد</a>
+ <a class="btn alt" href="https://www.youtube.com/@AhmedxAsiri">YouTube – القناة</a>
+</div>
+<small><a href="privacy.html">سياسة الخصوصية · Privacy</a> · <a href="support.html">الدعم · Support</a></small>
+</main>
+<script>
+// Hide a store button until its real link is filled in.
+document.querySelectorAll("a.btn").forEach(function(a){if(a.getAttribute("href").indexOf("_LINK")>-1)a.style.display="none"});
+// Put the visitor's own store first.
+var ua=navigator.userAgent;if(/iPhone|iPad|iPod/.test(ua)){var i=document.getElementById("ios");i.parentNode.insertBefore(i,i.parentNode.firstChild)}
+</script>
+</body>
+</html>
