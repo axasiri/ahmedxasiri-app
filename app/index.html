@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حمّل تطبيق AhmedxAsiri</title>
+<meta name="description" content="تطبيق قناة AhmedxAsiri: تختيمات ألعاب مترجمة وحلقات حصرية.">
+<meta property="og:title" content="حمّل تطبيق AhmedxAsiri">
+<meta property="og:description" content="تختيمات ألعاب مترجمة وحلقات حصرية داخل التطبيق.">
+<meta property="og:image" content="https://ahmedxasiri.com/logo.png">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/logo.png">
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#370f5e;color:#fff;
+       font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;text-align:center}
+  img{width:96px;height:96px;border-radius:22px}
+  p{opacity:.85}
+  a{color:#fff}
+</style>
+<script>
+// ===== Store links: edit these two lines only =====
+// iPhone: replace with your App Store link when the app is approved, e.g.
+//   "https://apps.apple.com/app/id1234567890"
+// Leave it "" until then; iPhone visitors go to the download page instead.
+const IOS_LINK = "";
+const ANDROID_LINK = "https://play.google.com/store/apps/details?id=com.ahmedxasiri.app";
+// ==================================================
+
+(function () {
+  const ua = navigator.userAgent || "";
+  const isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1); // iPad in desktop mode
+  const isAndroid = /Android/i.test(ua);
+
+  // Optional source tag for your ads, e.g. ahmedxasiri.com/app?src=tiktok
+  // (shows up in Google Play Console under "Acquisition").
+  const src = (new URLSearchParams(location.search).get("src") || "").replace(/[^\w-]/g, "").slice(0, 40);
+
+  let target = "/";                                   // computers: the download page with both buttons
+  if (isIOS && IOS_LINK) target = IOS_LINK;
+  else if (isAndroid) {
+    target = ANDROID_LINK;
+    if (src) target += "&referrer=" + encodeURIComponent("utm_source=" + src + "&utm_medium=link");
+  }
+  location.replace(target);
+})();
+</script>
+</head>
+<body>
+  <main>
+    <img src="/logo.png" alt="AhmedxAsiri">
+    <h1>جاري فتح المتجر…</h1>
+    <p>إذا ما انفتح تلقائيًا، <a href="/">اضغط هنا</a>.</p>
+  </main>
+</body>
+</html>
